@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": "test_user_001",
+    "action_type": "search",
+    "restaurant_id": "rest_001",
+    "cuisine_type": "川菜",
+    "price_range": "50-100",
+    "location": "北京市朝阳区三里屯",
+    "timestamp": "2025-07-31T14:07:03.057682",
+    "session_id": "session_1753942023"
+  },
+  {
+    "user_id": "test_user_001",
+    "action_type": "view",
+    "restaurant_id": "rest_001",
+    "cuisine_type": "川菜",
+    "price_range": "50-100",
+    "location": "北京市朝阳区三里屯",
+    "timestamp": "2025-07-31T14:07:03.059683",
+    "session_id": "session_1753942023"
+  },
+  {
+    "user_id": "test_user_001",
+    "action_type": "favorite",
+    "restaurant_id": "rest_001",
+    "cuisine_type": "川菜",
+    "price_range": "50-100",
+    "location": "北京市朝阳区三里屯",
+    "timestamp": "2025-07-31T14:07:03.060686",
+    "session_id": "session_1753942023"
+  },
+  {
+    "user_id": "test_user_001",
+    "action_type": "view",
+    "restaurant_id": "rest_002",
+    "cuisine_type": "日料",
+    "price_range": "100-200",
+    "location": "北京市朝阳区三里屯",
+    "timestamp": "2025-07-31T14:07:03.062684",
+    "session_id": "session_1753942023"
+  }
+]

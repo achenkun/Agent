@@ -1,0 +1,27 @@
+{
+  "test_user_001": {
+    "user_id": "test_user_001",
+    "cuisine_preferences": {
+      "川菜": 1.9,
+      "日料": 0.3,
+      "湘菜": 1
+    },
+    "price_preferences": {
+      "50-100": 1.9,
+      "100-200": 0.3
+    },
+    "location_preferences": {
+      "北京市朝阳区三里屯": 1.2,
+      "北京市朝阳区": 1
+    },
+    "dietary_restrictions": [
+      "不吃辣"
+    ],
+    "health_goals": [
+      "减肥",
+      "增肌"
+    ],
+    "dining_occasions": {},
+    "last_updated": "2025-07-31T14:07:03.063685"
+  }
+}
